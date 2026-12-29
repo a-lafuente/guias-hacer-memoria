@@ -4,7 +4,7 @@ Copias ligeras para descargar deprisa. La edición de referencia de cada guía, 
 
 - [América en vitrina](america-en-vitrina.pdf) · Emiliano Abad García, Jesús Izquierdo Martín · 4 MB · [Zenodo](https://doi.org/10.5281/zenodo.25410796)
 - [Los anormales del franquismo](los-anormales-del-franquismo.pdf) · Melania Moscoso Pérez · 3 MB · [Zenodo](https://doi.org/10.5281/zenodo.25424312)
-- [Anticoncepción para la democracia](anticoncepcion-para-la-democracia.pdf) · Agata Ignaciuk Klemba, María Teresa Ortiz Gómez · 5 MB · [Zenodo](https://doi.org/10.5281/zenodo.25424455)
+- [Anticoncepción para la democracia](anticoncepcion-para-la-democracia.pdf) · Agata Ignaciuk Klemba, Teresa Ortiz Gómez · 5 MB · [Zenodo](https://doi.org/10.5281/zenodo.25424455)
 - [El árbol de la ciencia](el-arbol-de-la-ciencia.pdf) · Lino Camprubí · 2 MB · [Zenodo](https://doi.org/10.5281/zenodo.13847935)
 - [Arco de la Victoria](arco-de-la-victoria.pdf) · Carolina Rodríguez-López · 3 MB · [Zenodo](https://doi.org/10.5281/zenodo.25424717)
 - [Autarquía o la planificación de la escasez](autarquia-o-la-planificacion-de-la-escasez.pdf) · David Conde Caballero, Gloria Román Ruiz, Claudio Hernández Burgos · 4 MB · [Zenodo](https://doi.org/10.5281/zenodo.25424108)

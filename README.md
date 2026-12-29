@@ -26,7 +26,7 @@ Copias ligeras para descargar deprisa. La edición de referencia de cada guía, 
 - [La Desbandá](la-desbanda.pdf) · Rogelio López Cuenca · 5 MB · [Zenodo](https://doi.org/10.5281/zenodo.13850438)
 - [Educar para obedecer](educar-para-obedecer.pdf) · Jesús Izquierdo Martín, Emiliano Abad García · 6 MB · [Zenodo](https://doi.org/10.5281/zenodo.13847885)
 - [Empresarios patriotas](empresarios-patriotas.pdf) · Enrique Faes Díaz, Sergio Riesco Roche · 4 MB · [Zenodo](https://doi.org/10.5281/zenodo.25411082)
-- [Exilio científico: Germán Somolinos d'Artois](exilio-cientifico-german-somolinos-d-artois.pdf) · Leoncio López-Ocón, Teresa López López, Irati Herrera Ros · 7 MB · [Zenodo](https://doi.org/10.5281/zenodo.13847995)
+- [Exilio científico: Germán Somolinos d'Ardois](exilio-cientifico-german-somolinos-d-ardois.pdf) · Leoncio López-Ocón, Teresa López López, Irati Herrera Ros · 7 MB · [Zenodo](https://doi.org/10.5281/zenodo.13847995)
 - [Franco: de mito a meme](franco-de-mito-a-meme.pdf) · Javier Rodrigo, Fernando Hernández Sánchez · 5 MB · [Zenodo](https://doi.org/10.5281/zenodo.25426399)
 - [La Guardia Mora](la-guardia-mora.pdf) · Andrea Villar del Valle · 7 MB · [Zenodo](https://doi.org/10.5281/zenodo.25424868)
 - [La I República](la-i-republica.pdf) · Florencia Peyrou Tubert · 8 MB · [Zenodo](https://doi.org/10.5281/zenodo.25422995)
